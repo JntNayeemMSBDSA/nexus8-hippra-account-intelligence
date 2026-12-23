@@ -181,6 +181,6 @@ Clear every filter and verify:
 
 Then run **Server → Run Optimizer**, address safe “Take action” items, and review every other recommendation. Tableau explains the Optimizer [here](https://help.tableau.com/current/pro/desktop/en-us/wbo_overview.htm). Test every filter, action, tooltip and dashboard at 100% zoom. Save the packaged workbook, but do not publish it or upload it to GitHub yet.
 
-## 9. Return for final QA
+## 9. Review the packaged workbook
 
-Send Codex the finished `.twbx` (preferred) or `.twb` plus its extract. Final QA will check formulas, totals, filters, actions, accessibility, layout, performance, methodological labels and source-path portability. GitHub publication happens only after that QA passes.
+Open the packaged workbook (`.twbx`) or the `.twb` file with its extract. Reconcile totals and formulas against the source data, then test filters and actions. Check the layout, accessibility, performance and methodology labels. Reopen the workbook on a second machine to catch broken source paths before publication.
